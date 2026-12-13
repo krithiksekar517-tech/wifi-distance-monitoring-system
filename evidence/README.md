@@ -2,11 +2,11 @@
 
 This folder contains screenshots from the project testing.
 
-* Wokwi circuit setup
-* Serial Monitor distance readings
-* ThingSpeak graph
-* Wi-Fi reconnection test
-* Offline data buffering test
-* Final code execution
+1) Wokwi circuit setup
+2) Serial Monitor distance readings
+3) ThingSpeak graph
+4) Wi-Fi reconnection test
+5) Offline data buffering test
+6) Final code execution
 
 The demonstration video will be added separately.
