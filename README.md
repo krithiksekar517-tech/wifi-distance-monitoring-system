@@ -88,3 +88,9 @@ A demonstration video is also included .
 Author :
 
 Krithik
+
+Project Evidence :
+
+Screenshots and testing results are available in the [evidence folder](evidence/).
+
+The project demonstration video is also linked in the evidence folder.
