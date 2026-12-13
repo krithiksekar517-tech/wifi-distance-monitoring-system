@@ -22,6 +22,7 @@ Wokwi Simulator
 
 ThingSpeak.
 
+
 Connections :
 
 VCC → VIN
@@ -32,15 +33,18 @@ TRIG → GPIO 5
 
 ECHO → GPIO 18.
 
+
+
 Working :
 
 The ultrasonic sensor measures the distance and sends the reading to the ESP32.
 
 The ESP32 connects to Wi-Fi and uploads the measured values to ThingSpeak, where they can be viewed on a graph.
 
-If Wi-Fi gets disconnected, the ESP32 automatically attempts to reconnect. Meanwhile, the readings are stored in a temporary buffer that can hold up to 10 values.
+If Wi-Fi gets disconnected, the ESP32 automatically attempts to reconnect. Meanwhile, the readings are stored in a temporary buffer that can hold up to 10 values.  
 
 Once Wi-Fi is connected again, the stored readings are uploaded to ThingSpeak.
+
 
 How to Run :
 
@@ -55,6 +59,7 @@ Add your ThingSpeak Write API Key in the code.
 Start the simulation and check the Serial Monitor.
 
 Open ThingSpeak to view the uploaded readings.
+
 
 Testing :
 
