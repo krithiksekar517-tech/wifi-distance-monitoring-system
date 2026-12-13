@@ -4,7 +4,7 @@ About the Project :
 
 This project is built using an ESP32 and an HC-SR04 ultrasonic sensor. It measures the distance of an object and sends the readings to ThingSpeak using Wi-Fi.
 
-One of the main things I focused on was handling Wi-Fi disconnections. Instead of losing readings when the connection is unavailable, the ESP32 stores them temporarily and uploads them once the connection is restored .
+One of the main this i focused was handling Wi-Fi disconnections. Instead of losing readings when the connection is unavailable, the ESP32 stores them temporarily and uploads them once the connection is restored .
 
 Components Used :
 
